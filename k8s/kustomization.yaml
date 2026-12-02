@@ -13,7 +13,7 @@ resources:
 images:
 - name: backend
   newName: kargtar/fileshare-backend
-  newTag: e7b605138541b4b7807820077a0a6ecf50df6fbc
+  newTag: 000b2c2a01ec51ce92f73c293c7cfe68af2fe9e4
 - name: frontend
   newName: kargtar/fileshare-frontend
-  newTag: e7b605138541b4b7807820077a0a6ecf50df6fbc
+  newTag: 000b2c2a01ec51ce92f73c293c7cfe68af2fe9e4
