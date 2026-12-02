@@ -1,4 +1,4 @@
-# bez dysku: po restarcie poda metadane znikają, pliki w S3 i tak wygasają same
+# no disk: metadata is lost when the pod restarts, files in S3 expire on their own anyway
 apiVersion: apps/v1
 kind: Deployment
 metadata:

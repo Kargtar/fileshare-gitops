@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: frontend # tag podbija CI z fileshare-app
+          image: frontend # tag is bumped by CI from fileshare-app
           ports:
             - containerPort: 80
           readinessProbe:
